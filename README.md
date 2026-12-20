@@ -1,45 +1,308 @@
 
-# 💫 Hi 👋, I'm Simran Choubey
-
-**A passionate Computer Science Student || Software Developer || DSA Enthusiast from India 🇮🇳**
-
-📧 Email Me 👉 ✉️ **simrankchoubey@gmail.com** For collaboration, projects, internships, or tech discussions 😊
-
-- 🔭 **I’m currently working on:** Full-stack & backend projects, DSA practice
-- 🌱 **I’m currently learning:**  Data Structures & Algorithms, Backend Development (Node.js, Express, MongoDB)
-- 👯 **I’m looking to collaborate on:**  Web development projects, open-source contributions
-- 🤔 **I’m looking for help with:** System design basics, scalable backend ideas
-- 💬 **Ask me about:** C, C++, DSA, Web Development, Git/GitHub
-- 📫 **How to reach me:** simrankchoubey@gmail.com
-- 😄 **Pronouns:**  She/Her
-- ⚡ **Fun fact:** I debug more than I code—and I enjoy it 😄
-  
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/simran-5124692a6) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@simran589)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:simarnkchoubey@gmail.com) 
-
-<!-- Snake Game Repo View -->
+<!-- ===================================================
+ SIMRAN.OS | PERSONAL DEVELOPER OPERATING SYSTEM
+ Cyber Dark Edition | GitHub Profile README
+==================================================== -->
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:312E81,100:06B6D4&height=190&section=header&text=SIMRAN.OS&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=PERSONAL%20DEVELOPER%20OPERATING%20SYSTEM&descSize=14&descAlignY=65&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=System+initialized...;Welcome+to+Simran's+digital+workspace.;Software+Engineer+%7C+Backend+%26+Full-Stack;Building+systems.+Solving+problems.+Shipping+ideas." />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-06B6D4?style=for-the-badge&logoColor=white)](https://the-simran-choubey.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-312E81?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simrankchoubey/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-0F172A?style=for-the-badge&logo=leetcode&logoColor=yellow)](https://leetcode.com/u/simrankchoubey/)
+
 </div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Simranchoubey&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Simranchoubey&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Simranchoubey&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Simranchoubey&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<div align="center">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+`SYSTEM STATUS: ONLINE` • `USER: SIMRAN` • `ACCESS LEVEL: DEVELOPER`
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Simranchoubey&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
+
+# 🖥️ Desktop
+
+```text
+╔════════════════════════════════════════════════════╗
+║                   SIMRAN.OS v2.0                  ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  USER       : Simran Choubey                       ║
+║  ROLE       : Software Engineer                    ║
+║  LOCATION   : Ahmedabad, India                     ║
+║  EDUCATION  : Computer Engineering                 ║
+║  GRADUATION : 2027                                 ║
+║                                                    ║
+║  WORKSPACE  : Backend & Full-Stack Development     ║
+║  CURRENT    : JobPilot AI                          ║
+║  STATUS     : Building & Learning                  ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
+
+Welcome to my digital workspace!
+
+I'm a Computer Engineering student interested in building reliable backend systems, full-stack applications, and AI-powered products.
+
+I enjoy solving challenging problems, understanding how systems work, and turning ideas into useful software.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Simranchoubey&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 📂 File Explorer
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 👨‍💻
+
+**About Me**
+
+[Explore](#-about-me)
+
+</td>
+<td align="center" width="25%">
+
+### ⚙️
+
+**Tech Stack**
+
+[Explore](#-system-components)
+
+</td>
+<td align="center" width="25%">
+
+### 🚀
+
+**Projects**
+
+[Explore](#-installed-applications)
+
+</td>
+<td align="center" width="25%">
+
+### 📊
+
+**Statistics**
+
+[Explore](#-system-monitor)
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+# 👨‍💻 About Me
+
+```bash
+simran@simran-os:~$ cat about.txt
+
+Hello! I'm Simran Choubey.
+
+I build:
+  > Backend applications
+  > Full-stack web applications
+  > REST APIs and database-driven systems
+  > AI-powered applications
+
+I enjoy:
+  > Data Structures & Algorithms
+  > Backend architecture
+  > Distributed systems
+  > Learning new technologies
+
+Current mission:
+  > Building JobPilot AI
+  > Becoming a stronger software engineer
+```
+
+---
+
+# ⚙️ System Components
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,python&theme=dark" />
+
+### Backend Services
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi&theme=dark" />
+
+### User Interface
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" />
+
+### Database & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,docker&theme=dark" />
+
+### Development Utilities
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode&theme=dark" />
+
+</div>
+
+---
+
+# 🚀 Installed Applications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🔗 URL Shortener
+
+`APPLICATION TYPE: BACKEND`
+
+**Stack:** Java · Spring Boot · PostgreSQL · Redis · Kafka
+
+- REST APIs and JWT authentication.
+- Cache-first redirection with Redis.
+- PostgreSQL persistence.
+- Rate limiting.
+- Asynchronous click analytics.
+
+</td>
+<td width="50%" valign="top">
+
+## 📦 ReturnDesk
+
+`APPLICATION TYPE: FULL-STACK`
+
+**Stack:** Next.js · TypeScript · PostgreSQL · Prisma
+
+- E-commerce returns management.
+- Server-side filtering and pagination.
+- Database constraints and validation.
+- Integration and E2E testing.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🤖 InterviewMate AI
+
+`APPLICATION TYPE: AI PRODUCT`
+
+**Stack:** React · Node.js · Express · MongoDB · Gemini
+
+- AI-generated interview questions.
+- Answer evaluation.
+- JWT authentication.
+- Interview history and tracking.
+
+</td>
+<td width="50%" valign="top">
+
+## 🎯 JobPilot AI
+
+`APPLICATION TYPE: CURRENT PROJECT`
+
+**Stack:** Next.js · Spring Boot · PostgreSQL · FastAPI
+
+- Job discovery platform.
+- Resume matching.
+- Skill-gap analysis.
+- Internship eligibility.
+- Personalized job recommendations.
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🏆 Achievements Directory
+
+```text
+/achievements
+│
+├── 🥇 Flinders University International AI Competition
+│   └── 1st Prize | USD 600
+│
+├── 💡 LeetCode
+│   └── Rating: 1698 | Top 14%
+│
+├── ⭐ CodeChef
+│   └── 3-Star | Peak Rating: 1779
+│
+├── 🏅 Contest Rankings
+│   └── Global Ranks: 59 and 68
+│
+└── 🔥 Problem Solving
+    └── 1000+ DSA Problems Solved
+```
+
+---
+
+# 📊 System Monitor
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Simranchoubey&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simranchoubey&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=22D3EE&text_color=E2E8F0" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Simranchoubey&theme=tokyonight&hide_border=true&background=080B18&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" />
+
+</div>
+
+---
+
+# 🛠️ Task Manager
+
+```text
+PID     PROCESS                     STATUS
+---------------------------------------------
+001     Backend Engineering         RUNNING
+002     Full-Stack Development      RUNNING
+003     DSA Practice                RUNNING
+004     JobPilot AI                 BUILDING
+005     System Design               LEARNING
+```
+
+---
+
+# 📡 Network Connections
+
+<div align="center">
+
+| SERVICE | CONNECTION |
+|:---|:---|
+| GitHub | [@Simranchoubey](https://github.com/Simranchoubey) |
+| LinkedIn | [Connect with me](https://www.linkedin.com/in/simrankchoubey/) |
+| Portfolio | [Visit portfolio](https://the-simran-choubey.vercel.app/) |
+| LeetCode | [View profile](https://leetcode.com/u/simrankchoubey/) |
+| Email | [Send message](mailto:simrankchoubey@gmail.com) |
+
+</div>
+
+---
+
+<div align="center">
+
+## `SYSTEM SHUTDOWN?`
+
+**Never. Just another deployment.**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+building.;Keep+shipping.;See+you+in+the+next+commit." />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:080B18&height=120&section=footer" />
+
+</div>
