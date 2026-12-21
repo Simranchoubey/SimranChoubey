@@ -16,6 +16,27 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-312E81?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simrankchoubey/)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-0F172A?style=for-the-badge&logo=leetcode&logoColor=yellow)](https://leetcode.com/u/simrankchoubey/)
 
+---
+
+
+<div align="center">
+
+
+
+<img src="https://komarev.com/ghpvc/?username=Simranchoubey&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge" alt="Profile views" />
+
+<img src="https://img.shields.io/github/followers/Simranchoubey?label=FOLLOWERS&style=for-the-badge&color=7B2CBF&logo=github" alt="GitHub followers" />
+
+<img src="https://img.shields.io/github/stars/Simranchoubey?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=22C55E&logo=github" alt="GitHub stars" />
+
+<br/><br/>
+
+`SYSTEM LOG: THANK YOU FOR VISITING SIMRAN.OS`
+
+</div>
+
+---
+
 </div>
 
 ---
